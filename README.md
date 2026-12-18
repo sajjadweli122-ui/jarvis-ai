@@ -1,2 +1,1 @@
-# jarvis-ai
-My personal JARVIS AI assistant
+# JARVIS AI\nMobile-friendly JARVIS-inspired assistant.\n\n## Deploy on Render\n- Create a Web Service from this GitHub repository.\n- Build command: `npm install`\n- Start command: `npm start`\n- Add `GROQ_API_KEY` in Render's Environment settings. Never commit a real key.\n- Optional: set `GROQ_MODEL` to a model available in your Groq account.\n\nVoice input uses browser speech recognition where supported. Spoken replies use the browser's built-in speech synthesis. A website cannot freely control Android apps or system settings.\n
